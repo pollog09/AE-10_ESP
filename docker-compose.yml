@@ -1,0 +1,16 @@
+# Laboratorio de AE-10. Un comando:  docker compose up --build
+services:
+  laboratorio:
+    build: .
+    container_name: ae10-laboratorio
+    # FLATSAT_HOST=1 hace que los ataques salgan por el sensor, que es el
+    # laboratorio tal como corre el curso.
+    environment:
+      FLATSAT_HOST: "1"
+      SIM_ARGS: "${SIM_ARGS:-}"
+    ports:
+      - "127.0.0.1:8000:8000"   # consola de tierra
+      - "127.0.0.1:5011:5011"   # consola del sensor
+    stdin_open: true
+    tty: true
+    restart: "no"
