@@ -7,8 +7,6 @@ exactamente lo que la nave emite.
 
     python3 challenges/generar.py            # con el laboratorio arriba
     python3 challenges/generar.py --paquetes 40
-
-Se corre desde dentro del contenedor, con el laboratorio levantado.
 """
 import argparse
 import pathlib
